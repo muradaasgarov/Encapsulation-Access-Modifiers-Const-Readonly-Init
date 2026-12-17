@@ -76,7 +76,7 @@ namespace Task_1
             {
                 for (int j = 0; j < Doctors.Length - 1 - i; j++)
                 {
-                    if (Doctors[j].Age > Doctors[i].Age)
+                    if (Doctors[j].Age > Doctors[j + 1].Age)
                     {
                         Doctor temp = Doctors[j];
                         Doctors[j] = Doctors[j + 1];
