@@ -1,0 +1,10 @@
+# Build
+[Bb]in/
+[Oo]bj/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
